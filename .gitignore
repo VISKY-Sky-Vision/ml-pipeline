@@ -1,0 +1,56 @@
+# --- Personal / local ---
+CLAUDE.local.md
+.env
+.env.*
+*.local.*
+
+# --- Data, never committed (see data/README.md) ---
+data/*
+!data/README.md
+!data/manifests/
+data/manifests/*
+!data/manifests/.gitkeep
+*.mat
+*.h5
+*.hdf5
+*.npy
+*.npz
+*.bin
+*.zip
+*.tar
+*.tar.gz
+
+# --- Training outputs ---
+runs/
+checkpoints/
+outputs/
+wandb/
+mlruns/
+lightning_logs/
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.engine
+*.trt
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# --- OS / editors ---
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
